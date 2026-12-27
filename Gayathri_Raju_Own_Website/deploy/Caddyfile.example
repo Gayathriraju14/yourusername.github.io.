@@ -1,0 +1,8 @@
+# EXAMPLE only: use a public DNS hostname you actually control.
+# Copy only the contents of public-site/ or an exported public website build to this root.
+# This is not a reverse proxy to the private Python editor.
+gayathriraju.com {
+    root * /srv/gayathri-portfolio
+    encode zstd gzip
+    file_server
+}

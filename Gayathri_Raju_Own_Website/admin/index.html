@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gayathri's Portfolio Editor</title><link rel="stylesheet" href="/admin.css"><script defer src="/admin.js"></script></head>
+<body><header><div class="brand"><span class="mark">GR.</span><div><strong>Portfolio editor</strong><small>Local workspace · Your data stays on this computer</small></div></div><div class="actions"><a class="button secondary" href="/" target="_blank" rel="noopener">Preview saved site</a><button class="primary" id="saveBtn" disabled>Save changes</button></div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">CONTENT MANAGEMENT</p><h1>Keep your story up to date.</h1><p>Edit your content, preview the saved version and export a public website. The editor itself is local-only.</p></div><div class="status-card"><span class="status-label">Database revision</span><strong id="revision">—</strong><span id="savedTime">Loading…</span></div></section>
+<div class="layout"><aside><nav id="tabs" aria-label="Edit section"><button data-tab="profile" class="selected">Profile &amp; education</button><button data-tab="chapters">Career journey</button><button data-tab="projects">Projects</button><button data-tab="skills">Skills</button><button data-tab="roles">Recruiter view</button><button data-tab="milestones">Roadmap</button></nav><div class="export-box"><h3>Publishing</h3><p>Save first, then export only your public frontend files.</p><a class="button primary" id="exportLink" href="/api/export">Download website ZIP</a><a class="button secondary" id="backupLink" href="/api/backup">Download JSON backup</a><small>Upload the extracted public website ZIP to your own web server. Your private editor and SQLite database are never included.</small></div></aside>
+<section class="content" aria-label="Editor">
+<div id="feedback" class="feedback" role="status">Loading saved content…</div>
+<div id="panel"></div>
+</section></div></main>
+<footer>Python · SQLite · HTML/CSS/JavaScript — local-only editor. Never expose this editor to the internet.</footer>
+</body></html>
